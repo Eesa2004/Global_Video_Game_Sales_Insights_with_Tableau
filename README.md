@@ -17,7 +17,7 @@ Includes forecasting and recommendations for the most profitable genre & platfor
 ---
 
 ## 🎥 Demo
-▶️ [Watch Screencam Walkthrough]([https://drive.google.com/file/d/1T0kKVfEhS2r81wku80cw8Ly87AADlzym/preview])  
+▶️ [Watch Screencam Walkthrough](https://drive.google.com/file/d/1T0kKVfEhS2r81wku80cw8Ly87AADlzym/preview)
 
 *(Or download `ScreenCam_Tableau_DN_executive_dashboard.mp4` from this repo’s files)*
 
